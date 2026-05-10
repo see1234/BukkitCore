@@ -1,0 +1,6 @@
+name: BukkitCore
+main: ru.socarp.aquaticland.bukkitcore.Core
+author: Socarp
+version: 1.0
+depend: [LuckPerms]
+api-version: 1.13
